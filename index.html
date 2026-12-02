@@ -2,302 +2,76 @@
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Tiem Nha Bong | Cửa hàng gói ứng dụng</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fcf8f1">
+<title>Tiệm Nhà Bông | Bio Link</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f5f7f6;--white:#fff;--ink:#22352f;--muted:#697b73;--accent:#347f69;--soft:#e9f4ee;--border:#dfe9e3;--shadow:0 12px 32px rgba(32,63,49,.06)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.55}button,input{font:inherit}button{cursor:pointer}a{text-decoration:none;color:inherit}.wrap{max-width:1150px;margin:auto;padding:0 20px}header{background:rgba(255,255,255,.96);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{font-size:22px;font-weight:800;color:var(--accent);display:flex;align-items:center;gap:9px}.brand-mark{display:grid;place-items:center;background:var(--accent);color:#fff;width:37px;height:37px;border-radius:12px}.navlinks{display:flex;gap:18px;font-size:14px;color:var(--muted)}.navlinks a:hover{color:var(--accent)}.hero{padding:65px 0 45px}.hero-inner{border-radius:25px;background:linear-gradient(120deg,#e4f1e8,#f9fbf8);padding:55px 50px;border:1px solid var(--border)}.eyebrow{color:var(--accent);font-size:13px;font-weight:bold;letter-spacing:1.5px;text-transform:uppercase}h1{font-size:clamp(31px,5vw,49px);line-height:1.18;margin:13px 0}h2{font-size:26px;margin:0 0 8px}h3{margin:0 0 8px}p{margin:0 0 16px}.muted{color:var(--muted)}.hero p{max-width:570px}.section{padding:24px 0 55px}.section-head{display:flex;justify-content:space-between;gap:16px;align-items:end;margin-bottom:23px}.search{width:290px;max-width:100%;border:1px solid var(--border);padding:13px 15px;border-radius:13px;background:#fff;outline:none}.search:focus{border-color:var(--accent)}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}.app-card,.package,.panel{background:var(--white);border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow)}.app-card{padding:23px;display:flex;flex-direction:column;min-height:250px;transition:transform .2s,border-color .2s}.app-card:hover,.package:hover{transform:translateY(-3px);border-color:#a9d2bd}.app-icon{width:62px;height:62px;border-radius:17px;background:var(--soft);color:var(--accent);display:grid;place-items:center;font-size:23px;font-weight:800;overflow:hidden;margin-bottom:17px}.app-icon img{width:100%;height:100%;object-fit:cover}.app-card h3{font-size:19px}.app-card p{font-size:14px;color:var(--muted);flex:1}.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;padding:11px 16px;border-radius:11px;border:1px solid var(--accent);background:var(--accent);color:white;font-size:14px;font-weight:700;transition:opacity .2s}.btn:hover{opacity:.87}.btn-outline{background:white;color:var(--accent)}.btn-small{padding:9px 13px}.detail-top{padding:25px 0 10px}.back{background:none;border:0;color:var(--accent);font-weight:700;padding:8px 0}.banner{position:relative;min-height:245px;border-radius:22px;overflow:hidden;background:linear-gradient(115deg,#cce5d6,#e9f3ec);border:1px solid var(--border);display:flex;align-items:end;margin:10px 0 28px;background-position:center;background-size:cover}.banner:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,51,40,.85),rgba(22,51,40,.24))}.banner-content{position:relative;color:white;padding:34px;display:flex;align-items:center;gap:18px}.banner .app-icon{margin:0;background:white;flex-shrink:0}.banner h1{font-size:37px;margin:0 0 6px}.banner p{margin:0;color:#eaf5ee}.detail-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px}.panel{padding:24px;margin-bottom:22px}.panel h2{font-size:21px;margin-bottom:12px}.features{margin:0;padding-left:20px;color:var(--muted)}.features li{margin:7px 0}.packages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.package{padding:19px;display:flex;flex-direction:column;min-height:205px;transition:transform .2s}.package .tag{align-self:flex-start;background:var(--soft);color:var(--accent);font-size:12px;font-weight:700;border-radius:30px;padding:4px 10px;margin-bottom:13px}.package h3{font-size:17px;line-height:1.35}.duration{font-size:13px;color:var(--muted)}.price{font-size:24px;font-weight:800;color:var(--accent);margin:14px 0}.package .btn{margin-top:auto}.note{font-size:12px;color:var(--muted)}details{border:1px solid var(--border);border-radius:12px;margin-top:12px;padding:15px;background:#fff}summary{cursor:pointer;font-weight:700}details ol,details ul{margin-bottom:0;padding-left:22px}details li{margin:9px 0}.contact-box{background:#edf6f0;border-radius:14px;padding:18px}.contact-box .btn{width:100%;margin:5px 0}.footer{border-top:1px solid var(--border);background:#fff;padding:30px 0;color:var(--muted);font-size:14px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.empty{grid-column:1/-1;color:var(--muted);padding:30px;text-align:center}.dialog{position:fixed;inset:0;background:rgba(20,36,29,.57);z-index:20;display:none;align-items:center;justify-content:center;padding:20px}.dialog.show{display:flex}.dialog-card{background:white;border-radius:19px;padding:26px;max-width:480px;width:100%;max-height:90vh;overflow:auto}.dialog-head{display:flex;justify-content:space-between;gap:10px;align-items:start}.close{border:0;background:#edf2ee;border-radius:9px;padding:6px 11px;font-size:22px}.order-text{white-space:pre-wrap;background:#f6f8f7;border:1px solid var(--border);border-radius:12px;padding:15px;margin:17px 0;font-size:14px;overflow-wrap:anywhere}.contact-actions{display:flex;flex-wrap:wrap;gap:9px}.contact-actions .btn{flex:1}.warning{background:#fff7e9;color:#77521b;border:1px solid #f1dfba;padding:12px;border-radius:10px;font-size:13px;margin-top:12px}
-@media(max-width:950px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.detail-layout{grid-template-columns:1fr}.packages{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:650px){.navlinks{gap:10px;font-size:12px}.hero{padding:28px 0}.hero-inner{padding:30px 24px}.grid,.packages{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.section-head{align-items:stretch;flex-direction:column}.search{width:100%}.app-card{padding:16px;min-height:235px}.app-card h3{font-size:17px}.banner-content{padding:24px;align-items:start}.banner h1{font-size:29px}.panel{padding:17px}.package{padding:15px}.price{font-size:21px}}@media(max-width:380px){.grid,.packages{grid-template-columns:1fr}.navlinks a:nth-child(2){display:none}.banner-content{flex-direction:column}.hero-inner{padding:26px 20px}}
+:root{--pink:#ed3978;--light:#f69ab8;--cream:#fcf9f2;--ink:#e93675}*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100svh;background:var(--cream);font-family:'Be Vietnam Pro',sans-serif;color:var(--ink);display:grid;place-items:center;overflow-x:hidden}.page{position:relative;isolation:isolate;width:min(100%,740px);padding:clamp(55px,9vw,94px) clamp(24px,9vw,76px) clamp(70px,10vw,120px);overflow:hidden}.decor{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}.hero{position:relative;text-align:center;padding:26px 0 0}.flower{position:absolute;width:48%;height:auto;left:50%;top:-20px;transform:translateX(-50%);z-index:-1;opacity:.45;animation:breathe 6s ease-in-out infinite}.hero h1{font-family:'Dancing Script',cursive;font-size:clamp(40px,8.8vw,86px);font-weight:700;line-height:1.25;letter-spacing:-1.8px;margin:0;white-space:nowrap;color:var(--pink)}.hero p{font-size:clamp(13px,3.2vw,28px);font-weight:500;color:#ec719c;margin:clamp(24px,5vw,45px) 0 0}.bow{display:block;width:100%;height:auto;margin:22px auto 16px}.links{display:grid;gap:clamp(7px,1.3vw,10px)}.link{position:relative;display:grid;grid-template-columns:clamp(64px,14vw,112px) 1fr 28px;align-items:center;min-height:clamp(53px,8.8vw,66px);padding:4px clamp(10px,3vw,22px) 4px 5px;border:1.5px solid #ef94b2;border-radius:999px;background:linear-gradient(105deg,#fff0f2,#fdf3f5 65%,#fff8f7);text-decoration:none;color:var(--pink);transition:transform .22s,box-shadow .22s,background .22s;overflow:hidden;animation:arrive .5s both;animation-delay:calc(var(--i)*55ms);-webkit-tap-highlight-color:transparent}.icon-wrap{display:flex;align-items:center;justify-content:center;position:relative;height:100%;padding:0 10px}.icon-wrap:after{content:'';position:absolute;right:0;height:62%;width:1px;background:#ee98b5}.icon-bg{display:grid;place-items:center;width:90%;max-width:80px;height:clamp(38px,6.5vw,49px);border-radius:25px;background:radial-gradient(ellipse,#fbd2df 25%,#fce0e7 75%,transparent 100%)}.icon-bg svg{width:clamp(29px,5.2vw,43px);height:clamp(29px,5.2vw,43px);fill:currentColor}.label{font-size:clamp(15px,3.55vw,30px);font-weight:700;letter-spacing:-.5px;padding-left:clamp(12px,3vw,24px);line-height:1.25}.arrow{width:23px;height:23px;justify-self:end;stroke:#ed789f;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}.link:before{content:'';position:absolute;inset:0;transform:translateX(-110%) skewX(-18deg);background:linear-gradient(90deg,transparent,#ffffff99,transparent);transition:transform .65s;pointer-events:none}@media(hover:hover){.link:hover{transform:translateY(-2px) scale(1.015);box-shadow:0 6px 19px #ed39782b;background:#ffe7ef}.link:hover:before{transform:translateX(110%) skewX(-18deg)}.link:hover .arrow{transform:translateX(3px)}}.link:active{transform:scale(.97)}.link:focus-visible{outline:3px solid #d92d6a;outline-offset:3px}.notice{position:fixed;bottom:24px;left:50%;transform:translate(-50%,15px);opacity:0;pointer-events:none;background:#d93670;color:#fff;border-radius:18px;padding:12px 20px;font-size:13px;max-width:90%;width:max-content;transition:.25s;z-index:10}.notice.show{opacity:1;transform:translate(-50%,0)}@keyframes arrive{from{opacity:0;translate:0 10px}to{opacity:1;translate:0 0}}@keyframes breathe{50%{opacity:.65;transform:translateX(-50%) scale(1.04)}}@media(max-width:360px){.page{padding-inline:16px}.hero h1{font-size:38px}.label{font-size:15px}.link{grid-template-columns:58px 1fr 22px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 
-/* GIAO DIỆN HỒNG NHẸ - TOÀN BỘ FONT ARIAL */
-:root{--bg:#fff8fb;--white:#fff;--ink:#493743;--muted:#826e7c;--accent:#c76592;--soft:#fff0f6;--border:#f2dce6;--shadow:0 12px 30px rgba(162,83,121,.09)}
-body{font-family:Arial,Helvetica,sans-serif;letter-spacing:.01em;overflow-x:hidden}
-.hero-inner{background:linear-gradient(125deg,#ffe5f0,#fff9fc)}
-.banner{background:linear-gradient(120deg,#edb8d0,#fff0f7)}
-.banner:before{background:linear-gradient(90deg,rgba(92,38,67,.82),rgba(92,38,67,.18))}
-.contact-box{background:#fff0f6}.app-card:hover,.package:hover{border-color:#e8b4cb}
-.dialog{z-index:40;background:rgba(51,27,42,.6)}
-.dialog-card{max-width:530px}.qr-wrap{text-align:center;border:1px solid var(--border);background:#fff9fc;border-radius:16px;padding:16px;margin:15px 0}
-.qr-wrap img{width:min(245px,100%);height:auto;aspect-ratio:1;object-fit:contain;background:white;border-radius:12px}
-.qr-price{font-size:25px;color:var(--accent);font-weight:800}.qr-note{font-size:12px;color:var(--muted);margin:8px 0 0}
-.floating-contact{position:fixed;right:16px;bottom:20px;z-index:25;display:flex;flex-direction:column;align-items:end;gap:9px}
-.float-toggle{border:0;border-radius:99px;background:var(--accent);color:white;padding:13px 19px;font-weight:bold;box-shadow:0 7px 22px #c7659255}
-.float-links{display:none;flex-direction:column;gap:8px;align-items:end;background:#fff;padding:12px;border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow)}
-.float-links.show{display:flex}.float-links a{display:block;background:var(--soft);color:var(--ink);border-radius:9px;padding:9px 15px;font-size:14px;font-weight:bold}
-@media(max-width:650px){.floating-contact{right:12px;bottom:12px}.float-toggle{padding:12px 15px}}
-
-/* =========== GIAO DIỆN THẺ ẢNH SẢN PHẨM =========== */
-html,body,body *,button,input,textarea,select,summary{font-family:Arial,Helvetica,sans-serif!important}
-.grid{grid-template-columns:repeat(4,minmax(0,1fr))}
-.app-card,.package{padding:12px;background:#fff;border:1px solid #efd9e3;border-radius:18px;overflow:hidden;min-width:0;min-height:0;box-shadow:0 9px 25px rgba(127,67,97,.09)}
-.app-card .app-icon{display:none}
-.product-cover{position:relative;width:100%;aspect-ratio:1.6/1;overflow:hidden;border-radius:13px;background:linear-gradient(135deg,#f5c5de,#e9d5fb 60%,#ffebf2);display:flex;align-items:center;justify-content:center;margin-bottom:13px}
-.product-cover img{width:100%;height:100%;object-fit:cover;display:block}
-.product-cover .cover-placeholder{display:flex;align-items:center;justify-content:center;gap:12px;padding:12px;text-align:center;font-size:clamp(15px,2vw,23px);font-weight:800;color:#7f4267;overflow-wrap:anywhere}
-.product-cover .cover-placeholder img{width:46px;height:46px;object-fit:contain;border-radius:12px;background:white;padding:3px;flex-shrink:0}
-.app-card h3,.package h3{font-size:15px;line-height:1.45;margin:0 2px 8px;font-weight:700;overflow-wrap:anywhere}
-.app-card p{font-size:13px;margin:0 2px 14px;line-height:1.5}
-.package .tag{margin:0 0 9px}
-.package .duration{margin-top:2px}
-.package .price{font-size:20px;margin:12px 0 14px;color:#c35385}
-.app-card .btn,.package .btn{width:100%;font-size:13px}
-.package{transition:transform .2s,border-color .2s}
-@media(max-width:950px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:650px){.grid,.packages{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.app-card,.package{padding:9px;border-radius:15px}.product-cover{border-radius:11px}.product-cover .cover-placeholder{font-size:14px;gap:6px}.product-cover .cover-placeholder img{width:34px;height:34px}.app-card h3,.package h3{font-size:13px}.package .price{font-size:18px}.app-card .btn,.package .btn{padding:10px 6px;font-size:12px}}
-@media(max-width:370px){.grid,.packages{grid-template-columns:1fr}}
-
-/* THẺ TRANG CHỦ GIỐNG MẪU: ẢNH LỚN TRÊN, THÔNG TIN BÊN DƯỚI */
-.grid .app-card{display:flex;flex-direction:column;min-height:0;aspect-ratio:auto;padding:12px;border-radius:17px;background:#202b3e;border:1px solid #35435d;overflow:hidden;gap:0}
-.grid .app-card .product-cover{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:1.75/1;border-radius:12px;margin:0 0 12px;background:#ead8e9;overflow:hidden}
-.grid .app-card .product-cover>img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
-.grid .app-card .product-cover .cover-placeholder{width:100%;height:100%;padding:12px;display:grid;place-items:center;font-size:13px;color:#765c71}
-.grid .app-card .product-cover .cover-placeholder img{display:none}
-.grid .app-card .app-card-info{position:static;inset:auto;padding:0;background:none;color:#f5f7fb;display:flex;flex-direction:column;gap:10px;flex:1}
-.grid .app-card .app-card-info h3{font-size:15px;line-height:1.5;color:#f5f7fb;margin:0;text-shadow:none}
-.grid .app-card .app-card-info .btn{background:#df81aa;color:#fff;border:0;border-radius:10px;width:100%;font-weight:700;margin-top:auto}
-.grid .app-card .app-card-info .btn:hover{background:#c76592}
-.grid .app-card:hover{border-color:#d79bb8}
-@media(max-width:650px){.grid .app-card{padding:8px;border-radius:13px}.grid .app-card .product-cover{border-radius:9px;margin-bottom:9px}.grid .app-card .app-card-info h3{font-size:13px}.grid .app-card .app-card-info .btn{font-size:12px;padding:9px 4px}}
+/* Tinh chỉnh typography và căn chỉnh nút */
+.hero h1{font-size:clamp(43px,11.2vw,96px);letter-spacing:-1.6px;line-height:1.18}
+.link{grid-template-columns:clamp(58px,13vw,96px) minmax(0,1fr) 24px;min-height:clamp(58px,9vw,70px)}
+.label{font-size:clamp(13px,2.65vw,22px);font-weight:700;letter-spacing:-.35px;line-height:1.35;padding:5px 8px 5px clamp(10px,2.4vw,19px);overflow-wrap:anywhere}
+@media(max-width:360px){.hero h1{font-size:clamp(34px,12vw,43px)}.link{grid-template-columns:53px minmax(0,1fr) 20px}.label{font-size:13px}}
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#"><span class="brand-mark">G</span><span id="brandName"> Tiem Nha Bong</span></a><nav class="navlinks"><a href="#">Trang chủ</a><a href="#danh-sach">Sản phẩm</a><a href="#lien-he">Liên hệ</a></nav></div></header>
-<main id="main"></main>
-<footer class="footer" id="lien-he"><div class="wrap footer-row"><span>© <span id="footerName">Tiem Nha Bong</span> · Cửa hàng độc lập, không đại diện cho các ứng dụng.</span><span>Liên hệ mua hàng qua các kênh đã cấu hình.</span></div></footer>
-<div class="dialog" id="orderDialog" role="dialog" aria-modal="true" aria-labelledby="orderTitle"><div class="dialog-card"><div class="dialog-head"><div><h2 id="orderTitle">Thông tin đặt hàng</h2><p class="muted">Sao chép tin nhắn và gửi cho cửa hàng.</p></div><button class="close" onclick="closeOrder()" aria-label="Đóng">×</button></div><div id="orderText" class="order-text"></div><div id="qrPayment"></div><div class="contact-actions"><button class="btn" onclick="copyOrder()">📋 Sao chép nội dung</button></div><div id="contactLinks" class="contact-actions" style="margin-top:10px"></div><div id="contactWarning" class="warning" hidden>Chủ cửa hàng chưa cấu hình đường dẫn liên hệ.</div></div></div>
-<div class="floating-contact"><div id="floatingLinks" class="float-links"></div><button class="float-toggle" type="button" onclick="toggleContacts()" aria-expanded="false" id="floatButton">💬 Liên hệ</button></div>
+<main class="page">
+<svg class="decor" viewBox="0 0 740 1110" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke-linecap="round">
+<g stroke="#f3b0c8" stroke-width="1.8"><path d="M-25 100 Q75 5 128 -24 M-30 82 Q90 86 184 -20"/><path d="M360 1130 Q440 1030 555 1065 T770 990 M500 1135 Q650 985 760 980"/></g>
+<g stroke="#ed89ad" stroke-width="4"><path d="M624 138 C595 82 643 75 638 111 C678 82 695 124 624 138Z"/><path d="M66 1040 C10 1031 30 994 52 1015 C54 969 88 985 66 1040Z"/></g>
+<g stroke="#ed6496" stroke-width="4"><path d="M103 147 l-17 -5 M115 131 l-12 -14 M134 122 l-4 -18"/></g>
+</svg>
+<header class="hero">
+<svg class="flower" viewBox="0 0 250 240" aria-hidden="true"><path d="M124 104 C56 -12 8 52 43 102 C-34 146 48 211 103 155 C78 255 182 262 176 161 C267 205 279 94 178 110 C235 -16 113 -28 124 104Z" stroke="#f3b2c9" stroke-width="7" fill="none" stroke-linejoin="round"/></svg>
+<h1>Tiệm Nhà Bông</h1>
+<p>Ở Đây Chúng Tôi Có Những Thứ Bạn Cần . Bạn Cho Shop Niềm Tin - Shop Cho Bạn Sự Tin Tưởng </p>
+</header>
+<svg class="bow" viewBox="0 0 600 68" aria-hidden="true"><defs><linearGradient id="fade"><stop stop-color="#f6c8d7" stop-opacity="0"/><stop offset="1" stop-color="#ef81a7"/></linearGradient></defs><path d="M12 29H240" stroke="url(#fade)" stroke-width="2.5"/><path d="M588 29H360" stroke="url(#fade)" stroke-width="2.5" transform="translate(600 0) scale(-1 1)" opacity="0"/><path d="M588 29H360" stroke="#ee95b3" stroke-width="2"/><path d="M300 29 C240 -32 222 45 278 37 L300 29 C354 -32 378 45 322 37 L300 29 M300 29 Q278 58 250 65 M300 29 Q325 58 351 65" fill="none" stroke="#ef83a8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<nav class="links" id="links" aria-label="Liên hệ Tiệm Nhà Bông"></nav>
+</main>
+<div class="notice" id="notice" role="status"></div>
 <script>
-/* ======================================================================
-  KHU VỰC CHỈNH SỬA — BẠN CHỈ CẦN SỬA TỪ ĐÂY ĐẾN DÒNG "HẾT CẤU HÌNH"
-  MỖI ỨNG DỤNG LÀ MỘT KHỐI RIÊNG, KHÔNG CẦN CHỈNH HTML/CSS BÊN DƯỚI.
-
-  GIÁ: ghi số, KHÔNG ghi dấu chấm: gia: 39000 => hiển thị 39.000đ
-       gia: null => hiển thị "Liên hệ"
-  ẢNH: để "" nếu chưa có link. Website sẽ tự dùng hình dự phòng.
-  THÊM GÓI: sao chép một dòng { ten: ..., loai: ..., han: ..., gia: ..., anh: "" },
-  THÊM ỨNG DỤNG: sao chép nguyên một khối { ... } và đổi id, tên, dữ liệu.
-======================================================================== */
-
-const CUA_HANG = {
-  ten: "Tiem Nha Bong",                       // ĐỔI TÊN CỬA HÀNG TẠI ĐÂY
-  gioiThieu: "Khám phá các gói ứng dụng phù hợp với nhu cầu của bạn. Xem giá rõ ràng và liên hệ để được tư vấn trước khi mua.",
-  zalo: "https://zalo.me/0981251350",                            // THAY LINK LIÊN HỆ TẠI ĐÂY (ví dụ https://zalo.me/09xxxxxxxx)
-  facebook: "https://www.facebook.com/vantruonggg.08",                        // THAY LINK LIÊN HỆ TẠI ĐÂY (link trang Facebook)
-  nhomZalo: "https://zalo.me/g/vzj45bc9lqytqbrz65gk",                         // LINK NHÓM ZALO TẠI ĐÂY
-  // THÔNG TIN NHẬN CHUYỂN KHOẢN - nhập để hiển thị QR kèm số tiền từng gói
-  nganHang: "Mb",                         // MÃ NGÂN HÀNG, ví dụ MB, VCB, ACB
-  soTaiKhoan: "0981251350",                       // SỐ TÀI KHOẢN NHẬN TIỀN
-  chuTaiKhoan: "DINH VAN TRUONG",                      // TÊN CHỦ TÀI KHOẢN (không dấu nếu cần)
-  noiDungChuyenKhoan: "CHUYEN TIEN" // Nội dung giao dịch minh bạch
-};
-
-// Chỉnh giá bán trong từng mục sản phẩm bên dưới.
-// Giá trong file giữ nguyên theo dữ liệu đã nhập; hãy tự xác nhận trước khi bán.
-
-
-/* THAY LINK ẢNH TẠI ĐÂY:
-   - anhThe: "https://...jpg" trong mỗi ứng dụng = ảnh PHỦ KÍN TOÀN BỘ thẻ ở trang chủ.
-   - Ảnh nên có tỉ lệ dọc 4:5; ảnh khác tỉ lệ sẽ được cắt vừa khung.
-   - anh: "https://...jpg" trong từng gói = ảnh riêng cho ô gói.
-     Ví dụ: {ten:"Wink VIP 1 tháng",loai:"VIP",han:"1 tháng",gia:100000,anh:"https://example.com/wink.jpg"},
-   - Nếu để trống, website báo Chưa thêm ảnh sản phẩm; không hiện logo phóng to.
-   - Không cần chỉnh CSS hoặc mã hiển thị bên dưới.
-*/
-const SAN_PHAM = [
-
-  // ===================== 01. MEITU =====================
-  {
-    id: "meitu", ten: "Meitu", logo: "https://cdn.upanhlaylink.com/i/v0GaYMBr.png", anhThe: "https://cdn.upanhlaylink.com/i/v0GaYMBr.png", banner: "", // THAY LINK ẢNH TẠI ĐÂY
-    moTa: "MEITU SVIP (VIP+) - Cấp sẵn / chính chủ riêng tư",
-    tinhNang: ["Meitu là ứng dụng chỉnh sửa ảnh, làm đẹp AI đến từ Trung Quốc được hàng triệu người dùng toàn cầu tin chọn. Tuy nhiên không phải gói hội viên nào của Meitu cũng giống nhau. Nếu Meitu VIP (Hội viên Hồng) chỉ giải quyết được nhu cầu chỉnh ảnh cơ bản trên điện thoại, thì Meitu SVIP – VIP+ (Hội viên Kim Cương) mới là gói mở khóa toàn bộ sức mạnh thật sự của Meitu: AI chuyên sâu, đa nền tảng, chất lượng 4K và không giới hạn bất kỳ tính năng nào."],
-    huongDan: ["Chọn gói.", "Thanh toán.", "Liên hệ shop để được cấp acc."],
-    dieuKhoan: [
-      "Quy định sử dụng 1 thiết bị:",
-      "Sử dụng 1 thiết bị cố định.",
-      "Nguyên tắc thiết bị: Hệ thống lưu theo địa chỉ IP máy. 1 lần đăng nhập = 1 thiết bị.",
-      "Không đăng nhập máy thứ 2: Kể cả khi đã đăng xuất máy cũ hoặc xóa app, vẫn tính là quá thiết bị.",
-      "Đổi máy/Thêm máy: Liên hệ Admin để mua thêm slot (có giảm giá).",
-      "Vi phạm: Tự ý đăng nhập nhiều máy dẫn đến lỗi thiết bị toàn bộ máy sẽ bị từ chối bảo hành.",
-      "Nếu phát hiện sai phạm bạn phải đền bù slot bị mất và tiền phạt vi phạm theo quy định."
-    ],
-    goi: [ // SỬA GIÁ TẠI ĐÂY
-      {ten:"Meitu 1 tuần",loai:"VIP",han:"1 tuần",gia:35000},
-      {ten:"Meitu 1 tháng",loai:"VIP",han:"1 tháng",gia:75000},
-      {ten:"Meitu 3 tháng",loai:"VIP",han:"3 tháng",gia:199000},
-      {ten:"Meitu 5 tháng",loai:"VIP",han:"5 tháng",gia:300000},
-      {ten:"Meitu 6 tháng",loai:"VIP",han:"6 tháng",gia:370000},
-      {ten:"Meitu 12 tháng",loai:"VIP",han:"12 tháng",gia:550000}
-    ]
-  },
-
-  // ===================== 02. XINGTU =====================
-  {
-    id:"xingtu",ten:"Xingtu",logo:"https://cdn.upanhlaylink.com/i/6SoTv0gX.png", anhThe: "https://cdn.upanhlaylink.com/i/6SoTv0gX.png",banner:"", // THAY LINK ẢNH TẠI ĐÂY
-    moTa:"Lựa chọn các gói VIP và SVIP với thời hạn linh hoạt.",
-    tinhNang:["Có tùy chọn VIP và SVIP", "Tư vấn quyền lợi theo từng gói"],
-    huongDan:["Chọn VIP hoặc SVIP.","Thanh Toán.","Liên hệ shop để được hỗ trợ"],
-    dieuKhoan: [
-      "LƯU Ý QUAN TRỌNG KHI SỬ DỤNG",
-      "Cập nhật ứng dụng: Đảm bảo sử dụng bản Xingtu mới nhất để trải nghiệm đủ tính năng.",
-      "Đăng nhập duy nhất: Chỉ đăng nhập 01 lần duy nhất trên 01 thiết bị.",
-      "Tuyệt đối KHÔNG ĐĂNG XUẤT: Việc đăng xuất (Log out) sẽ làm mất quyền VIP và shop không thể hỗ trợ đăng nhập lại.",
-      "Không hỗ trợ đổi máy: Tài khoản gắn liền với thiết bị đầu tiên bạn đăng nhập.",
-      "Sử dụng văn minh: Không thay đổi bất kỳ thông tin cá nhân nào của tài khoản."
-    ],
-    goi:[ // SỬA RIÊNG TÊN, LOẠI VIP/SVIP, THỜI HẠN VÀ GIÁ TỪNG DÒNG
-      {ten:"Xingtu VIP 1 ngày",loai:"VIP",han:"1 ngày",gia:35000},
-      {ten:"Xingtu VIP 1 tháng",loai:"VIP",han:"1 tháng",gia:120000},
-      {ten:"Xingtu SVIP 1 ngày",loai:"SVIP",han:"1 ngày",gia:45000},
-      {ten:"Xingtu SVIP 1 tuần",loai:"SVIP",han:"1 tuần",gia:95000},
-      {ten:"Xingtu SVIP 1 tháng",loai:"SVIP",han:"1 tháng",gia:145000},
-      {ten:"Xingtu SVIP 12 tháng",loai:"SVIP",han:"6 tháng",gia:750000},
-      {ten:"Xingtu SVIP 1 tháng chính chủ",loai:"SVIP",han:"12 tháng",gia:260000},
-      {ten:"Xingtu SVIP 12 tháng chính chủ",loai:"SVIP",han:"12 tháng",gia:1200000}
-    ]
-  },
-
-  // ===================== 03. WINK =====================
-  {
-    id:"wink",ten:"Wink",logo:"https://cdn.upanhlaylink.com/i/8Af9mPRs.png", anhThe: "https://cdn.upanhlaylink.com/i/8Af9mPRs.png",banner:"", // THAY LINK ẢNH TẠI ĐÂY
-    moTa:"Các lựa chọn gói Wink theo thời hạn.",
-    tinhNang:["Nhiều lựa chọn thời hạn","Xác nhận quyền lợi trước khi mua"],
-    huongDan:["Chọn gói Wink.","Thanh toán","Liên hệ shop để được cấp tài khoản"],
-    dieuKhoan: [
-      "Quy định sử dụng 1 thiết bị:",
-      "Sử dụng 1 thiết bị cố định\nNguyên tắc thiết bị: Hệ thống lưu theo địa chỉ IP máy. 1 lần đăng nhập = 1 thiết bị.\nKhông đăng nhập máy thứ 2: Kế cả khi đã đăng xuất máy cũ hoặc xóa app, vẫn tính là quá thiết bị.\nĐối máy/Thêm máy: Liên hệ Admin để mua thêm slot (có giảm giá).\nVi phạm: Tự ý đăng nhập nhiều máy dẫn đến lỗi thiết bị toàn bộ máy sẽ bị từ chối bảo hành.\nNếu phát hiện sai phạm bạn phải đền bù slot bị mất và tiền phạt vi phạm theo quy định."
-    ],
-    goi:[
-      {ten:"Wink 1 tháng",loai:"VIP",han:"1 tháng",gia:100000},
-      {ten:"Wink 1 năm",loai:"VIP",han:"1 năm",gia:550000},
-      {ten:"Wink 1 tháng",loai:"SVIP",han:"1 tháng",gia:155000},
-      {ten:"Wink 12 tháng",loai:"SVIP",han:"12 tháng",gia:850000},
-    ]
-  },
-
-  // ===================== 04. CAPCUT =====================
-  {
-    id:"capcut",ten:"CapCut",logo:"https://cdn.upanhlaylink.com/i/WRniFaOv.png", anhThe: "https://cdn.upanhlaylink.com/i/WRniFaOv.png",banner:"", // THAY LINK ẢNH TẠI ĐÂY
-    moTa:"Danh sách gói CapCut với thời hạn mẫu dễ tùy chỉnh.",
-    tinhNang:["Lựa chọn thời hạn","Tư vấn thông tin gói"],
-    huongDan:["Chọn thời hạn.","Thanh toán","Liên hệ shop để được cấp tài khoản ."],
-    dieuKhoan: [
-      "CHÍNH SÁCH BẢO HÀNH",
-      "Bảo hành 1 đổi 1 nếu lỗi trong thời gian sử dụng.",
-      "Khách hàng không đăng nhập vượt quá số lượng thiết bị đã mua ( 1 điện thoại 1 máy tính).",
-      "Không bảo hành nếu khách hàng đăng nhập quá số lượng thiết bị đã mua hoặc spam liên tục trong việc thực hiện thao tác (Lỗi truy cập thường xuyên) =>  đợi từ 10 - 14 ngày để app tự động mở hạn chế/ khoá tài khoản",
-      "Không thay đổi thông tin đăng nhập , username của tài khoản để được bảo hành nhé",
-      "Lỗi thường xuyên liên hệ admin để được hỗ trợ nhé (tuỳ trường hợp)",
-      "Lưu ý : Vui lòng không rời Space trong quá trình sử dụng !! Chỉ đăng nhập PC bằng app, không đăng nhập bằng web",
-      "CÁCH ĐĂNG NHẬP TRÊN PC: đăng nhập email bằng điện thoại ngay trên app Capcut, sau đó quét QR lên PC"
-    ],
-    goi:[
-      {ten:"CapCut 1 tháng",loai:"Pro",han:"1 tháng",gia:95000},
-      {ten:"CapCut 3 tháng",loai:"Pro",han:"3 tháng",gia:250000},
-      {ten:"CapCut 6 tháng",loai:"Pro",han:"6 tháng",gia:499000},
-      {ten:"CapCut 12 tháng",loai:"Pro",han:"12 tháng",gia:950000},
-      {ten:"CapCut 1 tháng chính chủ",loai:"Pro",han:"1 tháng",gia:115000},
-      {ten:"CapCut 3 tháng chính chủ",loai:"Pro",han:"3 tháng",gia:300000},
-      {ten:"CapCut 6 tháng chính chủ",loai:"Pro",han:"6 tháng",gia:600000},
-
-   ]
-  },
-
-  // ===================== 05. YOUTUBE =====================
-  {
-    id:"youtube",ten:"YouTube",logo:"https://cdn.upanhlaylink.com/i/jqnzZ0QD.png", anhThe: "https://cdn.upanhlaylink.com/i/jqnzZ0QD.png",banner:"", // THAY LINK ẢNH TẠI ĐÂY
-    moTa:"Các gói YouTube theo thời hạn, thông tin mẫu cần xác nhận.",
-    tinhNang:["Chọn thời hạn","Liên hệ xác nhận quyền lợi"],
-    huongDan:["Chọn gói.","Thanh toán.","Gửi email cho shop để shop tiến hành nâng."],
-    dieuKhoan:["Gói bán phải tuân thủ điều khoản nền tảng.","Chỉ đặt mua sau khi xác nhận loại gói phù hợp."],
-    goi:[
-      {ten:"YouTube 1 tháng",loai:"Tiêu chuẩn",han:"1 tháng",gia:59000},
-      {ten:"YouTube 3 tháng",loai:"Tiêu chuẩn",han:"3 tháng",gia:149000},
-    ]
-  },
-
-  // ===================== 06. HYPIC =====================
-  {
-    id:"hypic",ten:"Hypic",logo:"https://cdn.upanhlaylink.com/i/0L2is97s.png", anhThe: "https://cdn.upanhlaylink.com/i/0L2is97s.png",banner:"", // THAY LINK ẢNH TẠI ĐÂY
-    moTa:"Gói Hypic mẫu, tùy chỉnh thông tin theo sản phẩm thực tế.",
-    tinhNang:["Tiêu chuẩn dễ thay đổi"],
-    huongDan:["Chọn gói Hypic.","Thanh toán.","Liên hệ shop để được cấp tài khoản."],
-    dieuKhoan: [
-      "LƯU Ý QUAN TRỌNG KHI SỬ DỤNG:",
-      "Phương thức đăng nhập: Tài khoản được thực hiện đăng nhập thông qua liên kết với TikTok.",
-      "Giới hạn thiết bị: Để đảm bảo quyền lợi và sự ổn định của tính năng Pro, tài khoản chỉ được sử dụng trên 01 thiết bị cố định. Việc đăng nhập nhiều thiết bị có thể làm ảnh hưởng đến trạng thái nâng cấp của tài khoản.",
-      "LƯU Ý QUAN TRỌNG: Tắt \"Gỡ bỏ ứng dụng không dùng\" để tránh trường hợp tự động đăng xuất khi lâu không sử dụng (đối với trường hợp này bên shop không chịu trách nhiệm vì đây là lỗi khách quan từ máy khách). Cách tắt chế độ này: Vào cài đặt của máy -> Chọn mục Ứng dụng -> tìm kiếm Appstore -> kéo xuống chọn mục Gỡ bỏ ứng dụng và tắt đi",
-      "Các bước thực hiện đăng nhập: để tránh bị lỗi truy cập thường xuyên thì làm kĩ từng bước ở dưới:\nBước 1: Mở trình duyệt (cực kỳ quan trọng vì đăng nhập trực tiếp bằng app dễ lỗi) và đăng nhập Tiktok trên điện thoại của bạn.",
-      "Bước 2: Nhập Username và Mật khẩu vào mục Đăng nhập của TikTok. Nếu cần nhận Mã xác minh (OTP), hãy nhấn vào \"Link nhận mã\" được cung cấp và ấn bắt đầu nhận mã",
-      "Bước 3: Sau khi đăng nhập thành công. Vào ứng dụng Hypic, chọn dòng chữ Đăng nhập bằng TikTok / Sign in with TikTok",
-      "Bước 4: Hệ thống sẽ tự động chuyển hướng bạn sang trình duyệt TikTok và tự động đăng nhập vào Hypic.",
-      "Lưu ý 1: Nếu hệ thống không chuyển hướng qua trình duyệt thì xoá app Tiktok, sau khi đăng nhập thành công thì tải lại app Tiktok (Nếu không muốn mất dữ liệu vào mục \"Dung lượng Iphone -> Tiktok -> Gỡ bỏ ứng dụng -> sau khi đăng nhập Hypic thành công thì chọn Cài đặt lại dữ liệu)",
-      "Lưu ý 2: Nếu đã đăng nhập trình duyệt mà khi vào Hypic bắt đăng nhập lại thì cứ nhập lại username và mật khẩu đã cấp như bước 2 là vào được nhé",
-      "Vui lòng không đăng xuất, xoá app, đổi máy, thay đổi thông tin nếu vi phạm sẽ không hoàn tiền và bảo hành !",
-      "Đối với tiktok dùng để đăng nhập vui lòng không thay đổi thông tin, sử dụng tài khoản với bất kì mục đích gì !! Bên em sẽ thu hồi tài khoản sau khi mình đăng nhập thành công hypic (sau 1h sẽ tự động thu hồi tính từ lúc đăng nhập tiktok thành công, vui lòng thao tác đăng nhập nhanh chóng)."
-    ],
-    goi:[{ten:"Hypic - Gói Năm",loai:"Tiêu chuẩn",han:"1 năm",gia:250000}]
-  },
-
-  // ===================== 07. CANVA =====================
-  {
-    id:"canva",ten:"Canva",logo:"https://cdn.upanhlaylink.com/i/DF8KxRdQ.png", anhThe: "https://cdn.upanhlaylink.com/i/DF8KxRdQ.png",banner:"", // THAY LINK ẢNH TẠI ĐÂY
-    moTa:"Gói Canva mẫu, vui lòng xác nhận hình thức cấp quyền.",
-    tinhNang:["Tiêu chuẩn dễ thay đổi"],
-    huongDan:["Chọn gói Canva.","Thanh toán.","Gửi email cho shop để shop tiến hành nâng."],
-    dieuKhoan:["Cần tuân thủ điều khoản cấp quyền của nền tảng."],
-    goi:[{ten:"Canva - Tiêu chuẩn",loai:"Tiêu chuẩn",han:"1 năm",gia:190000}]
-  },
-
-  // THÊM ỨNG DỤNG TẠI ĐÂY: đặt dấu phẩy sau khối cuối rồi thêm một khối mới.
-  // THAY LINK LOGO: sửa trường logo: "https://..." của từng ứng dụng ở trên.
-  // Logo lấy từ favicon của website ứng dụng; có thể thay bằng ảnh icon chính xác của bạn.
+/* =====================================================
+   CHỈNH SỬA TÊN NÚT VÀ LINK TẠI ĐÂY
+   label: chữ hiển thị trên nút
+   url: đường dẫn thực tế (để trống nếu chưa có)
+   Điện thoại: 'tel:09xxxxxxxx'
+   Zalo: 'https://zalo.me/09xxxxxxxx'
+   TikTok: 'https://www.tiktok.com/@tenkenh'
+   Facebook: 'https://www.facebook.com/groups/tennhom'
+   ===================================================== */
+const contacts = [
+ { icon: 'phone', label: 'Zalo shop 1', url: 'https://zalo.me/0981251350' },
+ { icon: 'phone', label: 'Zalo shop 2', url: 'https://zalo.me/0819159899' },
+ { icon: 'phone', label: 'Zalo shop 3', url: 'https://zalo.me/0981554204' },
+ { icon: 'zalo', label: 'Nhóm Zalo · Tài khoản giá rẻ', url: 'https://zalo.me/g/bfrb2yiffuw5wj8fubw5' },
+ { icon: 'zalo', label: 'Nhóm Zalo · Chia sẻ & mua bán', url: 'https://zalo.me/g/pgsndkvqmozdjjdgc4oo' },
+ { icon: 'tiktok', label: 'Kênh TikTok của shop', url: 'https://www.tiktok.com/@tiemnhabongggg?is_from_webapp=1&sender_device=pc' },
+ { icon: 'group', label: 'Nhóm Facebook · Meitu & Xingtu', url: 'https://www.facebook.com/share/g/1CvdwzSJEz/' },
+ { icon: 'group', label: 'Nhóm Facebook · Tài khoản Premium', url: 'https://www.facebook.com/share/g/1CQMN4uNt5/' }
 ];
-
-/* ===================== HẾT CẤU HÌNH =====================
-  KHÔNG CẦN SỬA PHẦN DƯỚI NÀY. Đây là mã hiển thị tự động.
-========================================================== */
-const $=id=>document.getElementById(id);
-const safe=v=>String(v??"").replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const money=n=>typeof n==='number'&&Number.isFinite(n)?n.toLocaleString('vi-VN')+'đ':'Liên hệ';
-const icon=a=>`<div class="app-icon">${a.logo?`<img src="${safe(a.logo)}" alt="" onerror="this.remove();this.parentNode.textContent='${safe(a.ten.slice(0,1).toUpperCase())}'">`:safe(a.ten.slice(0,1).toUpperCase())}</div>`;
-// Ảnh từng thẻ: ưu tiên ảnh gói, sau đó ảnh ứng dụng; nếu chưa có ảnh thì dùng logo trên nền hồng.
-const cover=(app,goi)=>{
- const src=(goi&&goi.anh)||app.anhThe||'';
- const label=(goi&&goi.ten)||app.ten;
- const fallback=`<div class="cover-placeholder"><span>Chưa thêm ảnh sản phẩm</span></div>`;
- return `<div class="product-cover">${src?`<img src="${safe(src)}" alt="${safe(label)}" loading="lazy" onerror="this.outerHTML=decodeURIComponent('${encodeURIComponent(fallback)}')">`:fallback}</div>`;
+const icons = {
+ phone: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 2.5c.7-.3 1.5-.1 1.9.6l3 4.6c.4.6.3 1.4-.2 1.9l-1.8 1.8c1.1 2.2 2.9 4 5.1 5.1l1.8-1.8c.5-.5 1.3-.6 1.9-.2l4.6 3c.7.4.9 1.2.6 1.9-.8 2.4-3.1 3.8-5.6 3.2C9.5 20.8 3.2 14.5 1.4 6.1.8 3.6 4.2 3.3 6.6 2.5Z"/></svg>',
+ zalo: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 4h23c7 0 11 5 11 12v14c0 7-5 11-12 11H19L8 47v-8C3 37 1 33 1 27V16C1 9 6 4 13 4Z"/><text x="24" y="28" fill="white" font-family="Arial,sans-serif" font-weight="700" font-size="15" text-anchor="middle">Zalo</text></svg>',
+ tiktok: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 0c.4 3.1 2.1 5 5.1 5.2v4.1c-1.8.1-3.6-.5-5.1-1.6v8.2c0 10.4-11.3 10.1-13.1 3.3-1.2-4.4 1.5-9.4 8-9.6v4.3c-.6.1-1.2.2-1.8.4-1.7.6-2.7 1.8-2.4 3.5.6 3.3 6.7 4.2 6.2-2.3V0Z"/></svg>',
+ group: '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="12" r="7"/><circle cx="8" cy="17" r="5.5"/><circle cx="40" cy="17" r="5.5"/><path d="M12 42V32a12 12 0 0 1 24 0v10zM1 37v-8a8 8 0 0 1 13-6c-4 4-4 9-4 14zM47 37v-8a8 8 0 0 0-13-6c4 4 4 9 4 14z"/></svg>'
 };
-const listItems=(items,tag='li')=>(items||[]).map(x=>`<${tag}>${safe(x)}</${tag}>`).join('');
-function showHome(){
- $('main').innerHTML=`<section class="hero"><div class="wrap"><div class="hero-inner"><span class="eyebrow">Cửa hàng gói ứng dụng</span><h1>Ứng dụng yêu thích,<br>gói dùng phù hợp.</h1><p class="muted">${safe(CUA_HANG.gioiThieu)}</p><a class="btn" href="#danh-sach">Khám phá sản phẩm →</a></div></div></section><section class="section" id="danh-sach"><div class="wrap"><div class="section-head"><div><h2>Danh mục ứng dụng</h2><p class="muted">Chọn ứng dụng để xem gói và giá.</p></div><input class="search" id="search" type="search" placeholder="🔎 Tìm ứng dụng..." aria-label="Tìm ứng dụng"></div><div class="grid" id="appGrid"></div></div></section>`;
- $('search').addEventListener('input',e=>drawApps(e.target.value));drawApps('');
-}
-function drawApps(query){let q=query.trim().toLocaleLowerCase('vi');let apps=SAN_PHAM.filter(a=>a.ten.toLocaleLowerCase('vi').includes(q));$('appGrid').innerHTML=apps.map(a=>`<article class="app-card">${cover(a)}<div class="app-card-info"><h3>${safe(a.ten)}</h3><a class="btn" href="#app/${encodeURIComponent(a.id)}" aria-label="Xem các gói ${safe(a.ten)}">Xem các gói →</a></div></article>`).join('')||'<p class="empty">Không tìm thấy ứng dụng phù hợp.</p>'}
-function showDetail(a){
- $('main').innerHTML=`<div class="wrap detail-top"><button class="back" onclick="location.hash=''">← Quay lại danh sách</button><div class="banner" id="banner"><div class="banner-content">${icon(a)}<div><h1>${safe(a.ten)}</h1><p>${safe(a.moTa)}</p></div></div></div><div class="detail-layout"><div><section class="panel"><h2>Thông tin ứng dụng</h2><p class="muted">${safe(a.moTa)}</p><ul class="features">${listItems(a.tinhNang)}</ul></section><section class="panel"><h2>Các gói đang bán</h2><p class="muted">Chọn gói phù hợp để liên hệ đặt hàng.</p><div class="packages">${a.goi.map((p,i)=>`<article class="package">${cover(a,p)}<span class="tag">${safe(p.loai||'Gói ứng dụng')}</span><h3>${safe(p.ten)}</h3><div class="duration">Thời hạn: ${safe(p.han)}</div><div class="price">${money(p.gia)}</div><button class="btn" onclick="openOrder('${safe(a.id)}',${i})">Đặt mua ngay →</button></article>`).join('')}</div></section><section class="panel"><h2>Hướng dẫn & điều khoản</h2><details><summary>Hướng dẫn sử dụng ${safe(a.ten)}</summary><ol>${listItems(a.huongDan)}</ol></details><details><summary>Điều khoản sử dụng ${safe(a.ten)}</summary><ul>${listItems(a.dieuKhoan)}</ul></details></section></div><aside><div class="panel"><h2>Cần tư vấn?</h2><p class="muted">Liên hệ cửa hàng để hỏi về ${safe(a.ten)}.</p><div class="contact-box"><button class="btn" style="width:100%" onclick="openOrder('${safe(a.id)}',-1)">Liên hệ về ${safe(a.ten)}</button></div></div><div class="panel"><h3>Lưu ý</h3><p class="muted">Đây là cửa hàng độc lập, không phải website chính thức của ứng dụng.</p></div></aside></div></div>`;
- if(a.banner){const b=$('banner');const img=new Image();img.onload=()=>b.style.backgroundImage=`url("${a.banner.replace(/"/g,'%22')}")`;img.src=a.banner}
-}
-function route(){const hash=decodeURIComponent(location.hash.slice(1));if(hash.startsWith('app/')){const app=SAN_PHAM.find(a=>a.id===hash.slice(4));if(app)showDetail(app);else showHome()}else showHome();window.scrollTo(0,0)}
-let currentMessage='';
-function openOrder(id,index){const a=SAN_PHAM.find(x=>x.id===id);if(!a)return;const p=a.goi[index];currentMessage=p?`Xin chào ${CUA_HANG.ten}!\nTôi muốn đặt gói:\nỨng dụng: ${a.ten}\nTên gói: ${p.ten}\nLoại: ${p.loai||'Không phân loại'}\nThời hạn: ${p.han}\nGiá hiển thị: ${money(p.gia)}\nNhờ cửa hàng tư vấn cách mua và sử dụng.`:`Xin chào ${CUA_HANG.ten}! Tôi muốn được tư vấn về ứng dụng ${a.ten}.`;
- const qr=$('qrPayment');
- if(p && typeof p.gia==='number' && p.gia>0 && CUA_HANG.nganHang.trim() && CUA_HANG.soTaiKhoan.trim()){
-   const noiDung=CUA_HANG.noiDungChuyenKhoan.trim() || 'Thanh toan don hang';
-   const url=`https://img.vietqr.io/image/${encodeURIComponent(CUA_HANG.nganHang.trim())}-${encodeURIComponent(CUA_HANG.soTaiKhoan.trim())}-compact2.png?amount=${encodeURIComponent(p.gia)}&addInfo=${encodeURIComponent(noiDung)}&accountName=${encodeURIComponent(CUA_HANG.chuTaiKhoan)}`;
-   qr.innerHTML=`<div class="qr-wrap"><h3>Quét QR để thanh toán</h3><img alt="Mã QR chuyển khoản" src="${safe(url)}" onerror="this.style.display='none';this.nextElementSibling.textContent='Không tải được mã QR. Vui lòng liên hệ cửa hàng.'"><p class="qr-note">Kiểm tra tên người nhận và số tiền trong ứng dụng ngân hàng trước khi chuyển.</p><div class="qr-price">${money(p.gia)}</div><div class="note">${safe(CUA_HANG.nganHang)} · ${safe(CUA_HANG.soTaiKhoan)} · ${safe(CUA_HANG.chuTaiKhoan)}</div><div class="note">Nội dung: ${safe(noiDung)}</div></div>`;
- }else{qr.innerHTML='<div class="warning">Chưa cấu hình QR thanh toán hoặc gói chưa có giá. Hãy liên hệ cửa hàng để đặt mua.</div>'}
- $('orderText').textContent=currentMessage;const links=[['Zalo',CUA_HANG.zalo],['Facebook',CUA_HANG.facebook],['Telegram',CUA_HANG.telegram]];$('contactLinks').innerHTML=links.filter(x=>/^https:\/\//i.test(x[1])).map(([name,url])=>`<a class="btn btn-outline btn-small" target="_blank" rel="noopener noreferrer" href="${safe(url)}">Mở ${name} ↗</a>`).join('');$('contactWarning').hidden=!!links.some(x=>/^https:\/\//i.test(x[1]));$('orderDialog').classList.add('show')}
-function closeOrder(){$('orderDialog').classList.remove('show')}
-async function copyOrder(){try{await navigator.clipboard.writeText(currentMessage);alert('Đã sao chép nội dung đặt hàng!')}catch(e){const t=document.createElement('textarea');t.value=currentMessage;document.body.appendChild(t);t.select();const ok=document.execCommand('copy');t.remove();alert(ok?'Đã sao chép nội dung đặt hàng!':'Không thể sao chép tự động. Hãy chọn và sao chép nội dung trong hộp thoại.')}}
-$('orderDialog').addEventListener('click',e=>{if(e.target===$('orderDialog'))closeOrder()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeOrder()});
-function toggleContacts(){const el=$('floatingLinks');const open=el.classList.toggle('show');$('floatButton').setAttribute('aria-expanded',String(open))}
-function setupFloatingContacts(){
- const items=[['Facebook',CUA_HANG.facebook],['Zalo',CUA_HANG.zalo],['Nhóm Zalo',CUA_HANG.nhomZalo],['Telegram',CUA_HANG.telegram]];
- const valid=items.filter(x=>/^https:\/\//i.test(x[1]));
- $('floatingLinks').innerHTML=valid.length?valid.map(([name,url])=>`<a href="${safe(url)}" target="_blank" rel="noopener noreferrer">${safe(name)} ↗</a>`).join(''):'<span class="note">Chưa thêm liên kết liên hệ.</span>';
-}
-setupFloatingContacts();
-$('brandName').textContent=CUA_HANG.ten;$('footerName').textContent=CUA_HANG.ten;document.title=CUA_HANG.ten+' | Cửa hàng gói ứng dụng';window.addEventListener('hashchange',route);route();
+const nav=document.getElementById('links');
+let timer;
+contacts.forEach((item,i)=>{
+ const a=document.createElement('a');a.className='link';a.style.setProperty('--i',i);
+ const valid=/^(https?:\/\/|tel:|mailto:)/i.test(item.url);
+ a.href=valid?item.url:'#';
+ if(valid && /^https?:/i.test(item.url)){a.target='_blank';a.rel='noopener noreferrer';}
+ a.innerHTML='<span class="icon-wrap"><span class="icon-bg">'+icons[item.icon]+'</span></span><span class="label"></span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 4 8 8-8 8"/></svg>';
+ a.querySelector('.label').textContent=item.label;
+ if(!valid)a.addEventListener('click',e=>{e.preventDefault();const n=document.getElementById('notice');n.textContent='Liên kết này chưa được cập nhật.';n.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>n.classList.remove('show'),2600);});
+ nav.appendChild(a);
+});
 </script>
 </body>
 </html>
